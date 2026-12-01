@@ -41,7 +41,7 @@ Ainda em **Storage**, o nome do bucket aparece no topo da página, no formato
 ## 4. Definir as regras de segurança
 
 Em **Storage → Regras**, publique o arquivo versionado
-[`Devops/firebase/storage.rules`](../Devops/firebase/storage.rules), reproduzido abaixo.
+[`Devops/firebase/storage.rules`](../../Devops/firebase/storage.rules), reproduzido abaixo.
 Ele inclui os dois prefixos: `postings/` e `profiles/`. Publicar somente a regra dos
 anúncios permite salvar a foto de perfil pelo backend, mas a leitura pelo navegador
 retorna `403` e o avatar volta às iniciais.

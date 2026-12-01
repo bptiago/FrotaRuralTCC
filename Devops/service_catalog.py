@@ -27,6 +27,6 @@ def render(schema):
 
 if __name__ == "__main__":
     schema = json.loads((ROOT / "BackEnd/coverage-report/openapi.json").read_text())
-    target = ROOT / "Documentation/SERVICOS_BACKEND_CATALOGO.md"
+    target = ROOT / "Documentation/artifacts/SERVICOS_BACKEND_CATALOGO.md"
     target.write_text(render(schema))
     print(f"Updated {target.relative_to(ROOT)}")

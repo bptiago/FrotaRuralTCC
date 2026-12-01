@@ -1,6 +1,6 @@
 # Migrações de banco de dados
 
-O schema é versionado por Django migrations. O [histórico extraído do Git](MIGRACOES_HISTORICO.md) lista arquivo, operações, commit, data e autoria. Uma data de commit não comprova aplicação no banco nem utilização em determinada sprint; essa correspondência deve ser confirmada no ADO.
+O schema é versionado por Django migrations. O histórico extraído do Git (gerado por `python3 Devops/migration_inventory.py` em `Documentation/MIGRACOES_HISTORICO.md`) lista arquivo, operações, commit, data e autoria. Uma data de commit não comprova aplicação no banco nem utilização em determinada sprint; essa correspondência deve ser confirmada no ADO.
 
 ## Módulos atuais
 

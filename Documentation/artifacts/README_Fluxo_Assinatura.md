@@ -8,9 +8,8 @@ O **porquê** de cada decisão (base legal, canonicalização, encadeamento, imu
 está na Parte 2 de [`README_Arquitetura_Fotos_e_Assinatura.md`](README_Arquitetura_Fotos_e_Assinatura.md).
 Aqui o foco é o mapa de chamadas.
 
-> **Atualização (2026-10-21) — revisões congeladas.** Os passos 1.2, 1.3 e 1.5 do
-> [plano de implementação](IMPLEMENTATION_PLAN_T01_T07.md) mudaram o que se assina; a
-> seção 12 resume o comportamento atual e prevalece sobre trechos antigos abaixo.
+> **Atualização (2026-10-21) — revisões congeladas.** As revisões de contrato
+> mudaram o que se assina; a seção 12 resume o comportamento atual e prevalece sobre trechos antigos abaixo.
 
 ---
 
@@ -29,7 +28,7 @@ Aqui o foco é o mapa de chamadas.
 | Evidência | `BackEnd/contracts/signature_evidence.py` | Hash, encadeamento, verificação e OTP |
 | Modelos | `BackEnd/contracts/models.py` | `Contracts`, `ContractSignatures`, `ContractSignatureOtps` |
 | E-mail | `BackEnd/authentication/emailing/email.py` | `send_contract_signature_otp_email` via Resend |
-| Banco | `Database/schema.sql` + `api/migrations/0002` | Tabelas e triggers append-only |
+| Banco | `Documentation/structure/schema.sql` + `api/migrations/0002` | Tabelas e triggers append-only |
 
 ### Rotas
 
@@ -398,7 +397,7 @@ flowchart TD
 
 A camada do banco existe porque a do modelo só protege quem passa pelo ORM. As triggers
 `contract_signatures_no_update` e `contract_signatures_no_delete` são criadas tanto pela
-migração `0002` quanto pelo `Database/schema.sql`.
+migração `0002` quanto pelo `Documentation/structure/schema.sql`.
 
 > **Consequência prática:** não dá para apagar assinaturas de teste com `DELETE`. Para
 > ensaiar, rode dentro de uma transação e faça rollback; para limpar um banco de

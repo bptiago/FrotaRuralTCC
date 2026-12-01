@@ -170,8 +170,7 @@ preços atuais, contratos novos, transações sem criação parcial, expiração
 idempotência e concorrência real no PostgreSQL. Os testes de navegador percorrem
 o dashboard, a prévia, a criação, os conflitos e a retomada de pagamento.
 
-Os resultados consolidados desta revisão serão registrados no
-[relatório de integração](README_Merge_Readiness.md). Pagamento e provedores
+Pagamento e provedores
 externos são simulados nos testes automatizados; isso não constitui validação de
 uma cobrança real.
 
@@ -182,10 +181,10 @@ A conexão com o projeto Supabase foi verificada pelo session pooler com TLS.
 remoto.** Existem 27 tabelas no schema privado `frota_rural`, nenhuma no schema
 `public` e nenhuma migration pendente. As verificações da API em execução
 passaram. Os usuários, anúncios e aluguéis locais não foram copiados. O
-[seed de demonstração](../Devops/SEED.md) foi aplicado separadamente, incluindo
+[seed de demonstração](../../Devops/SEED.md) foi aplicado separadamente, incluindo
 histórico fictício para experimentar a recorrência e notificações iniciais.
 
-O [guia Supabase](../Devops/SUPABASE.md) explica a configuração de TLS, o schema
+O [guia Supabase](../../Devops/SUPABASE.md) explica a configuração de TLS, o schema
 privado `frota_rural`, a verificação sem exposição de senhas e as migrations
 explícitas. O ambiente em execução usa o override Supabase; a configuração padrão
 continua disponível para retornar ao PostgreSQL local. Redis permanece no Docker.

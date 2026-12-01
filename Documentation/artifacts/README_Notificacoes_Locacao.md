@@ -74,4 +74,3 @@ no Supabase, as tabelas da aplicação ficam no schema privado `frota_rural`.
 
 As suítes automatizadas usam PostgreSQL local e fixtures próprias. O ambiente
 Supabase recebe somente as migrations e os dados de demonstração autorizados.
-Os resultados finais ficam no [relatório de integração](README_Merge_Readiness.md).

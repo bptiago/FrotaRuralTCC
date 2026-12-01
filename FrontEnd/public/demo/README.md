@@ -2,7 +2,7 @@
 
 Este diretório é servido em `/demo` pelo Vite e copiado para `dist/demo` no build.
 O seed usa URLs absolutas; `Devops/dev.py` calcula a porta do frontend automaticamente.
-Veja [as instruções do seed](../../../../Devops/SEED.md) para popular o banco.
+Veja [as instruções do seed](../../../Devops/SEED.md) para popular o banco.
 
 ## Máquinas
 

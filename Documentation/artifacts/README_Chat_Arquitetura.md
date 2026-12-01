@@ -8,7 +8,7 @@
 Ship 1:1 real-time messaging scoped to a rental **or** a posting inquiry, with read
 receipts, unread badges, and moderation, on Postgres as the single source of truth.
 
-- **Postgres only.** No Firestore, no dual-write. `Database/schema.sql` is a checked-in
+- **Postgres only.** No Firestore, no dual-write. `Documentation/structure/schema.sql` is a checked-in
   artifact and must stay in sync.
 - **No `conversations` table.** Threads are derived from `messages` columns.
 - **Backend and frontend build in parallel** against the contract in §3, which is frozen.
@@ -82,7 +82,7 @@ by string reference — no circular import, `api` never imports `chat`.
 | `BackEnd/administration/views.py` | add moderation-queue views at the end | backend |
 | `BackEnd/administration/urls.py:16` | add two admin routes | backend |
 | `BackEnd/administration/serializer.py` | add `MessageModerationDecisionSerializer` | backend |
-| `Database/schema.sql:179-188` | rewrite `messages`, add `message_reports` | backend |
+| `Documentation/structure/schema.sql:179-188` | rewrite `messages`, add `message_reports` | backend |
 | `BackEnd/djangoapi/settings.py` | INSTALLED_APPS, `ASGI_APPLICATION`, `CHANNEL_LAYERS`, `CHAT_BANNED_WORDS`, spectacular tag | **infra** |
 | `BackEnd/djangoapi/asgi.py` | ProtocolTypeRouter | **infra** |
 | `BackEnd/docs/requirements.txt` | new pins | **infra** |
@@ -577,7 +577,7 @@ The report row is created by a *user-facing chat endpoint*, so the model lives i
 `administration/views.py` imports it (it already imports `api.models`, `contracts.models`,
 `machines.models`, `postings.models`, `users.models`). `PostingModeration` stays where it is.
 
-### 4.5 `Database/schema.sql` — replace lines 179-188
+### 4.5 `Documentation/structure/schema.sql` — replace lines 179-188
 
 ```sql
 -- Messages
@@ -631,7 +631,7 @@ The old `CREATE INDEX idx_messages_rental_id` line is deleted.
 
 Implemented once in `BackEnd/chat/threads.py`; REST views and `ChatConsumer` both call the same
 functions. Roles come from `users.Users.role` (`'locador'`, `'locatario'`, `'operador'`,
-`'admin'` — `Database/schema.sql:4`).
+`'admin'` — `Documentation/structure/schema.sql:4`).
 
 ### Participant sets
 
@@ -1227,7 +1227,7 @@ BackEnd/administration/views.py
 BackEnd/administration/urls.py
 BackEnd/administration/serializer.py
 BackEnd/administration/permissions.py          (new)
-Database/schema.sql
+Documentation/structure/schema.sql
 ```
 **Must NOT touch:** `BackEnd/djangoapi/settings.py`, `BackEnd/djangoapi/asgi.py`,
 `BackEnd/docs/requirements.txt`, `compose.yaml`, `.env.example`, anything under `Devops/`,
@@ -1247,7 +1247,7 @@ FrontEnd/src/components/Navbar.tsx
 FrontEnd/src/pages/AnuncioDetalhe.tsx
 FrontEnd/src/pages/AnaliseLocacao.tsx
 ```
-**Must NOT touch:** anything under `BackEnd/`, `Database/`, `Devops/`, `compose.yaml`,
+**Must NOT touch:** anything under `BackEnd/`, `Documentation/structure/`, `Devops/`, `compose.yaml`,
 `.env.example`, `FrontEnd/src/contexts/AuthContext.tsx`, `FrontEnd/src/services/AxiosInstance.ts`,
 `FrontEnd/src/components/ProtectedRoute.tsx`.
 
@@ -1267,7 +1267,7 @@ BackEnd/djangoapi/settings.py
 BackEnd/djangoapi/asgi.py
 ```
 **Must NOT touch:** anything under `BackEnd/chat/`, `BackEnd/administration/`, `BackEnd/api/`,
-`Database/`, `FrontEnd/`.
+`Documentation/structure/`, `FrontEnd/`.
 
 ### Shared-file ownership summary
 
@@ -1278,7 +1278,7 @@ BackEnd/djangoapi/asgi.py
 | `BackEnd/docs/requirements.txt` | **Infra** | Backend may install locally, never commit pins. |
 | `BackEnd/chat/routing.py`, `chat/middleware.py` | **Backend** | Infra reads them, never edits them. |
 | `FrontEnd/src/main.tsx` | **Frontend** | |
-| `Database/schema.sql` | **Backend** | Infra does not run it (compose uses Django `migrate`). |
+| `Documentation/structure/schema.sql` | **Backend** | Infra does not run it (compose uses Django `migrate`). |
 
 ---
 

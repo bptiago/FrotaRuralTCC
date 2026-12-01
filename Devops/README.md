@@ -117,7 +117,7 @@ localização, e cita somente fontes efetivamente usadas.
 Se encontrar preço do usado mas faltar o novo, o app mostra **Estimativa** com
 confiança baixa e premissas explícitas de depreciação de 10% ao ano e piso de
 retenção de 40%. Esse valor calculado não é salvo como cotação pesquisada; veja
-[a fórmula e os limites](../Documentation/README_Sugestao_Preco_Hora.md#34-equivalente-novo-estimado-quando-o-preço-não-é-publicado).
+[a fórmula e os limites](../Documentation/artifacts/README_Sugestao_Preco_Hora.md#34-equivalente-novo-estimado-quando-o-preço-não-é-publicado).
 Sem preço usado com fonte, continua disponível somente a edição manual.
 O adaptador não faz retries automáticos nem
 fallback para outro provedor. Respostas incompletas, sem fontes, cota esgotada

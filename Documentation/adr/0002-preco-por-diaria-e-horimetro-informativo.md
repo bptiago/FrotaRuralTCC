@@ -7,8 +7,7 @@
 
 O requisito T03 previa cobrar horas excedentes a partir das leituras de horímetro:
 franquia de horas incluídas, cálculo do excedente, aprovação ou contestação pelas
-partes e uma cobrança complementar. A auditoria
-[FEATURE_AUDIT_T01_T07.md](../FEATURE_AUDIT_T01_T07.md) encontrou apenas os dois
+partes e uma cobrança complementar. A auditoria de 14/10/2026 encontrou apenas os dois
 campos inteiros de leitura, aceitando valores negativos e decrescentes, e um
 contrato que prometia esse acerto (cláusula 4.3, pagamento da diferença direto ao
 Locador) sem que a plataforma o executasse.
@@ -45,8 +44,7 @@ locação paga de R$ 3.024,00 para R$ 5.040,00 sem alterar o pagamento aprovado.
   `total_price`. Se um pagamento aprovado divergir de `total_price` (o defeito da
   auditoria), o pagamento prevalece e `total_price` é corrigido.
 - O texto do contrato precisa deixar de prometer cobrança por hora excedente. Isso
-  é feito junto das revisões imutáveis do contrato (passos 1.2 e 1.5 do
-  [plano de implementação](../IMPLEMENTATION_PLAN_T01_T07.md)).
+  é feito junto das revisões imutáveis do contrato.
 - A sugestão de preço para o locador (`BackEnd/pricing/`) continua usando o
   horímetro acumulado da máquina como indicador de desgaste. Ela só propõe uma
   tarifa; não define o valor de nenhuma locação.

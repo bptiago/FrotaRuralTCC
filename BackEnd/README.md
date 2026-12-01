@@ -1,4 +1,4 @@
-> API atual: [guia dos serviços](../Documentation/README_Servicos_Backend.md), [catálogo](../Documentation/SERVICOS_BACKEND_CATALOGO.md), [cobertura e evidências](../Documentation/EVIDENCIAS_QUALIDADE.md), [migrações](../Documentation/README_Database_Migrations.md) e [observabilidade](../Devops/OBSERVABILIDADE.md).
+> API atual: [guia dos serviços](../Documentation/artifacts/README_Servicos_Backend.md), [catálogo](../Documentation/artifacts/SERVICOS_BACKEND_CATALOGO.md), [migrações](../Documentation/artifacts/README_Database_Migrations.md) e [observabilidade](../Devops/OBSERVABILIDADE.md).
 
 # Frota Rural - BackEnd
 
@@ -189,8 +189,8 @@ cd BackEnd
 ## Endereço base e documentação da API
 
 A API local usa `http://127.0.0.1:8000/api` (ajuste a porta conforme o ambiente).
-Consulte o [guia dos serviços](../Documentation/README_Servicos_Backend.md) e o
-[catálogo de operações](../Documentation/SERVICOS_BACKEND_CATALOGO.md).
+Consulte o [guia dos serviços](../Documentation/artifacts/README_Servicos_Backend.md) e o
+[catálogo de operações](../Documentation/artifacts/SERVICOS_BACKEND_CATALOGO.md).
 Swagger está em `/api/schema/swagger-ui`; ele informa campos, autenticação,
 exemplos e erros conforme os serializers atuais. Senhas de cadastro são enviadas
 no campo definido pelo serializer, nunca como um hash produzido pelo cliente.

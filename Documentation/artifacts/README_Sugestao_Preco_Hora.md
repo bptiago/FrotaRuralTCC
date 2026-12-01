@@ -523,4 +523,4 @@ nessas falhas e não há promessa de um prazo fixo para a cota voltar. O tratame
 vale tanto para a pesquisa quanto para a extração.
 
 Veja a configuração e as restrições de cada provedor no
-[guia Docker](../Devops/README.md#precificação-com-groq-gratuito).
+[guia Docker](../../Devops/README.md#precificação-com-groq-gratuito).

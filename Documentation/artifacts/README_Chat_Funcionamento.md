@@ -32,7 +32,7 @@ e a moderação.
 | Tela da conversa | `FrontEnd/src/pages/Mensagens/Mensagens.tsx` | Lista de threads + conversa + composer |
 | Inbox dos dashboards | `FrontEnd/src/components/ChatInboxPanel.tsx` | Mesma lista, reaproveitada nos dois dashboards |
 | Fila de denúncias | `FrontEnd/src/pages/Admin/Denuncias.tsx` | Tela do administrador |
-| Banco | `Database/schema.sql` + `chat/migrations/0001`, `0002` | Tabelas `messages` e `message_reports` |
+| Banco | `Documentation/structure/schema.sql` + `chat/migrations/0001`, `0002` | Tabelas `messages` e `message_reports` |
 
 ### Visão geral
 

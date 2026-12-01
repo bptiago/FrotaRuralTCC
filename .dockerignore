@@ -16,7 +16,6 @@ BackEnd/ml/data/cnh
 BackEnd/ml/data/not_cnh
 BackEnd/ml/data/raw
 BackEnd/ml/data/synth
-Database/backups
 videos
 
 # Local credentials are supplied through the development bind mount.

@@ -64,9 +64,9 @@ devolução confirmada: acompanhe `refunds`.
 
 ## Documentação e evidências
 
-No repositório, `Documentation/README_Servicos_Backend.md` contém o guia de execução;
-`Documentation/SERVICOS_BACKEND_CATALOGO.md` lista todas as operações;
+No repositório, `Documentation/artifacts/README_Servicos_Backend.md` contém o guia de execução;
+`Documentation/artifacts/SERVICOS_BACKEND_CATALOGO.md` lista todas as operações;
 `Devops/STRIPE.md` explica o sandbox de pagamentos e `Devops/OBSERVABILIDADE.md` descreve
-logs, métricas e saúde. O protocolo de chat está em `Documentation/README_Chat_Arquitetura.md`.
+logs, métricas e saúde. O protocolo de chat está em `Documentation/artifacts/README_Chat_Arquitetura.md`.
 O OpenAPI pode ser exportado em `/api/schema?format=json`; o ReDoc está em `/api/schema/redoc`.
 """
